@@ -1,11 +1,12 @@
-<img align="right" height="24" src="https://komarev.com/ghpvc/?username=bayupradityaa&label=Profile+Views&color=FFD177&style=flat-square&labelColor=0d1117" alt="Profile Views" />
-<br clear="right" />
-
-<!-- ============================== HERO ============================== -->
+<!-- ============================== WRAPPED BANNER ============================== -->
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:FFD177,100:F0A500&section=header&text=Bayu%20Praditya&fontSize=52&fontColor=0D1117&fontAlignY=40&animation=fadeIn" alt="Bayu Praditya" />
+  <a href="https://git-wrapped.com/profiles/bayupradityaa">
+    <img width="100%" src="https://git-wrapped.com/api/github/wrapped-card?username=bayupradityaa&theme=0" alt="My 2026 GitHub Wrapped" />
+  </a>
+
+  <br><br>
 
   <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=16&duration=3000&pause=1200&color=FFD177&center=true&vCenter=true&repeat=true&width=660&height=28&lines=Engineering+resilient+software%2C+validated+by+automated+tests;Full-Stack+Engineer+%26+SDET;Founder+%26+Lead+Engineer+at+CLT.Store+(Since+2022);B.S.+in+Informatics+%40+Gunadarma+University;Open+for+Software+Engineering+%26+SDET+Opportunities" alt="Typing Taglines" />
 
@@ -47,48 +48,6 @@
 </td>
 </tr>
 </table>
-
-```ts
-interface EngineerProfile {
-  identity: string;
-  education: string;
-  disciplines: string[];
-  venture: {
-    name: string;
-    since: number;
-    role: string;
-    responsibilities: string[];
-  };
-  currentlyExploring: string[];
-  openTo: string[];
-}
-
-const bayuPraditya: EngineerProfile = {
-  identity: "Full-Stack Engineer & SDET",
-  education: "B.S. in Informatics — Gunadarma University",
-  disciplines: [
-    "Full-Stack Web Engineering",
-    "End-to-End & API Test Automation",
-    "Applied Machine Learning & Computer Vision"
-  ],
-  venture: {
-    name: "CLT.Store",
-    since: 2022,
-    role: "Founder · Lead Engineer · QA Owner",
-    responsibilities: [
-      "High-reliability payment flows",
-      "3rd-party API resilience & reconciliation",
-      "Automated QA pipelines"
-    ]
-  },
-  currentlyExploring: [
-    "AI-assisted test automation",
-    "Computer vision in production",
-    "Fault-tolerant system design"
-  ],
-  openTo: ["Internships", "Full-time & contract roles", "Technical collaboration"]
-};
-```
 
 <details>
 <summary><b>🔎 Engineering Focus — production case experience</b></summary>
